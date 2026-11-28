@@ -3,7 +3,7 @@
   "period": "2026-11-2",
   "used": {
    "№1": 1,
-   "№2": 352
+   "№2": 383
   },
   "warned": []
  },
@@ -52,7 +52,6 @@
     "listing_sold_out": false,
     "price": 31.0,
     "sizes": [
-     "M",
      "L",
      "XL"
     ],
@@ -126,7 +125,6 @@
     "listing_sold_out": false,
     "price": 36.0,
     "sizes": [
-     "L",
      "XL"
     ],
     "slug": "jaded-london-uo-exclusive-kasper-printed-waffle-t-shirt",
@@ -1069,9 +1067,7 @@
     "sizes": [
      "28",
      "30",
-     "32",
-     "34",
-     "36"
+     "34"
     ],
     "slug": "jaded-london-camo-carpenter-cargo-trousers",
     "sold_out": false
@@ -1412,6 +1408,6 @@
    }
   }
  },
- "last_size_check": "2026-11-28T12:45:53.976790+00:00",
+ "last_size_check": "2026-11-28T20:46:53.153009+00:00",
  "version": 2
 }
