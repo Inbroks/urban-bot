@@ -3,7 +3,7 @@
   "period": "2026-11-2",
   "used": {
    "№1": 1,
-   "№2": 384
+   "№2": 412
   },
   "warned": []
  },
@@ -387,7 +387,6 @@
     "listing_sold_out": false,
     "price": 35.0,
     "sizes": [
-     "XS",
      "S",
      "M",
      "L",
@@ -462,6 +461,7 @@
    },
    "first_seen": "2026-10-11",
    "last_seen": "2026-11-29",
+   "missing": true,
    "name": "Jaded London Green Waffle Long Sleeve Henley Tee",
    "style": "0281382100032",
    "uk": {
@@ -791,6 +791,7 @@
    },
    "first_seen": "2026-10-11",
    "last_seen": "2026-11-29",
+   "missing": true,
    "name": "Jaded London Barrel Monster Joggers",
    "style": "0283382100027",
    "uk": {
@@ -1409,6 +1410,6 @@
    }
   }
  },
- "last_size_check": "2026-11-28T20:46:53.153009+00:00",
+ "last_size_check": "2026-11-29T12:59:28.284342+00:00",
  "version": 2
 }
