@@ -2,7 +2,7 @@
  "credits": {
   "period": "2026-12-1",
   "used": {
-   "№1": 97
+   "№1": 123
   },
   "warned": []
  },
@@ -323,7 +323,7 @@
    "color": "041",
    "color_name": "Navy",
    "de": {
-    "checked": "2026-12-02",
+    "checked": "2026-12-04",
     "full_price": 55.0,
     "price": 35.0,
     "slug": "jaded-london-navy-star-sun-faded-graphic-tee"
@@ -337,6 +337,7 @@
     "listing_sold_out": false,
     "price": 31.0,
     "sizes": [
+     "S",
      "L"
     ],
     "slug": "jaded-london-navy-star-sun-faded-graphic-tee",
@@ -641,6 +642,34 @@
      "XL"
     ],
     "slug": "jaded-london-black-the-victim-hoodie",
+    "sold_out": false
+   }
+  },
+  "0281382100045_066": {
+   "color": "066",
+   "color_name": "Pink",
+   "de": {
+    "checked": "2026-12-04",
+    "full_price": 99.0,
+    "price": 99.0,
+    "slug": "jaded-london-red-washed-distressed-hoodie"
+   },
+   "first_seen": "2026-12-04",
+   "last_seen": "2026-12-04",
+   "name": "Jaded London Red Washed Distressed Hoodie",
+   "style": "0281382100045",
+   "uk": {
+    "full_price": 80.0,
+    "listing_sold_out": false,
+    "price": 80.0,
+    "sizes": [
+     "XS",
+     "S",
+     "M",
+     "L",
+     "XL"
+    ],
+    "slug": "jaded-london-red-washed-distressed-hoodie",
     "sold_out": false
    }
   },
@@ -1385,6 +1414,34 @@
     "sold_out": false
    }
   },
+  "0283382100061_040": {
+   "color": "040",
+   "color_name": "Blue",
+   "de": {
+    "checked": "2026-12-04",
+    "full_price": 109.0,
+    "price": 109.0,
+    "slug": "jaded-london-teal-hardcore-diamante-script-joggers"
+   },
+   "first_seen": "2026-12-04",
+   "last_seen": "2026-12-04",
+   "name": "Jaded London Teal Hardcore Diamante Script Joggers",
+   "style": "0283382100061",
+   "uk": {
+    "full_price": 85.0,
+    "listing_sold_out": false,
+    "price": 85.0,
+    "sizes": [
+     "XS",
+     "S",
+     "M",
+     "L",
+     "XL"
+    ],
+    "slug": "jaded-london-teal-hardcore-diamante-script-joggers",
+    "sold_out": false
+   }
+  },
   "0283382100064_091": {
    "color": "091",
    "color_name": "Indigo",
@@ -1581,6 +1638,6 @@
    }
   }
  },
- "last_size_check": "2026-12-04T05:00:24.708726+00:00",
+ "last_size_check": "2026-12-04T14:03:27.560984+00:00",
  "version": 2
 }
