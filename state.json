@@ -2,7 +2,7 @@
  "credits": {
   "period": "2026-12-1",
   "used": {
-   "№1": 196
+   "№1": 221
   },
   "warned": []
  },
@@ -163,7 +163,7 @@
    "color": "010",
    "color_name": "White",
    "de": {
-    "checked": "2026-12-03",
+    "checked": "2026-12-06",
     "full_price": 69.0,
     "price": 45.0,
     "slug": "jaded-london-13-applique-linen-top2"
@@ -177,6 +177,7 @@
     "listing_sold_out": false,
     "price": 38.0,
     "sizes": [
+     "S",
      "M",
      "L",
      "XL"
@@ -336,7 +337,6 @@
     "listing_sold_out": false,
     "price": 31.0,
     "sizes": [
-     "S",
      "L"
     ],
     "slug": "jaded-london-navy-star-sun-faded-graphic-tee",
@@ -1636,6 +1636,6 @@
    }
   }
  },
- "last_size_check": "2026-12-05T21:14:49.763882+00:00",
+ "last_size_check": "2026-12-06T12:56:49.849676+00:00",
  "version": 2
 }
