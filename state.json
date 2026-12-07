@@ -2,7 +2,7 @@
  "credits": {
   "period": "2026-12-1",
   "used": {
-   "№1": 246
+   "№1": 271
   },
   "warned": []
  },
@@ -64,14 +64,13 @@
    "color": "776",
    "color_name": "",
    "de": {
-    "checked": "2026-12-04",
+    "checked": "2026-12-07",
     "full_price": 55.0,
     "price": 55.0,
     "slug": "jaded-london-uo-exclusive-ecru-ines-waffle-long-sleeve-top"
    },
    "first_seen": "2026-10-11",
-   "last_seen": "2026-12-06",
-   "missing": true,
+   "last_seen": "2026-12-07",
    "name": "Jaded London UO Exclusive Ecru Ines Waffle Long Sleeve Top",
    "style": "0281382100012",
    "uk": {
@@ -948,7 +947,7 @@
    "color": "001",
    "color_name": "Black",
    "de": {
-    "checked": "2026-12-03",
+    "checked": "2026-12-07",
     "full_price": 109.0,
     "price": 85.0,
     "slug": "jaded-london-wasted-youth-xl-colossus-jeans"
@@ -962,6 +961,8 @@
     "listing_sold_out": false,
     "price": 68.0,
     "sizes": [
+     "30",
+     "32",
      "34"
     ],
     "slug": "jaded-london-wasted-youth-xl-colossus-jeans",
@@ -1638,6 +1639,6 @@
    }
   }
  },
- "last_size_check": "2026-12-06T21:10:00.724734+00:00",
+ "last_size_check": "2026-12-07T14:47:28.770581+00:00",
  "version": 2
 }
