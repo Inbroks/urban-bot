@@ -2,7 +2,7 @@
  "credits": {
   "period": "2026-12-1",
   "used": {
-   "№1": 244
+   "№1": 246
   },
   "warned": []
  },
@@ -1097,6 +1097,7 @@
    },
    "first_seen": "2026-10-11",
    "last_seen": "2026-12-07",
+   "missing": true,
    "name": "Jaded London Green Divine Airbrush Straight Leg Joggers",
    "style": "0283382100046",
    "uk": {
