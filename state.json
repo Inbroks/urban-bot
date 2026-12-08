@@ -2,7 +2,7 @@
  "credits": {
   "period": "2026-12-1",
   "used": {
-   "№1": 294
+   "№1": 316
   },
   "warned": []
  },
@@ -112,9 +112,9 @@
    "color": "041",
    "color_name": "Navy",
    "de": {
-    "checked": "2026-12-03",
+    "checked": "2026-12-08",
     "full_price": 55.0,
-    "price": 39.0,
+    "price": 32.0,
     "slug": "jaded-london-uo-exclusive-kasper-printed-waffle-t-shirt"
    },
    "first_seen": "2026-10-11",
@@ -124,7 +124,7 @@
    "uk": {
     "full_price": 45.0,
     "listing_sold_out": false,
-    "price": 36.0,
+    "price": 27.0,
     "sizes": [
      "XL"
     ],
@@ -136,7 +136,7 @@
    "color": "001",
    "color_name": "Black",
    "de": {
-    "checked": "2026-11-26",
+    "checked": "2026-12-08",
     "full_price": 55.0,
     "price": 35.0,
     "slug": "jaded-london-washed-black-haze-henley-tee"
@@ -148,7 +148,7 @@
    "uk": {
     "full_price": 45.0,
     "listing_sold_out": false,
-    "price": 36.0,
+    "price": 31.0,
     "sizes": [
      "L",
      "XL"
@@ -188,9 +188,9 @@
    "color": "030",
    "color_name": "Green",
    "de": {
-    "checked": "2026-11-26",
+    "checked": "2026-12-08",
     "full_price": 55.0,
-    "price": 39.0,
+    "price": 35.0,
     "slug": "jaded-london-green-star-sun-faded-t-shirt"
    },
    "first_seen": "2026-10-11",
@@ -200,7 +200,7 @@
    "uk": {
     "full_price": 45.0,
     "listing_sold_out": false,
-    "price": 36.0,
+    "price": 31.0,
     "sizes": [
      "XS",
      "S"
@@ -213,7 +213,7 @@
    "color": "010",
    "color_name": "White",
    "de": {
-    "checked": "2026-11-26",
+    "checked": "2026-12-08",
     "full_price": 55.0,
     "price": 32.0,
     "slug": "jaded-london-echo-bitten-cropped-tee"
@@ -225,7 +225,7 @@
    "uk": {
     "full_price": 45.0,
     "listing_sold_out": false,
-    "price": 36.0,
+    "price": 27.0,
     "sizes": [
      "S",
      "M",
@@ -293,9 +293,9 @@
    "color": "000",
    "color_name": "Assorted",
    "de": {
-    "checked": "2026-11-26",
+    "checked": "2026-12-08",
     "full_price": 75.0,
-    "price": 49.0,
+    "price": 45.0,
     "slug": "jaded-london-adrenaline-checked-polo-shirt"
    },
    "first_seen": "2026-10-13",
@@ -305,7 +305,7 @@
    "uk": {
     "full_price": 60.0,
     "listing_sold_out": false,
-    "price": 48.0,
+    "price": 36.0,
     "sizes": [
      "XS",
      "S",
@@ -333,7 +333,7 @@
    "uk": {
     "full_price": 45.0,
     "listing_sold_out": false,
-    "price": 31.0,
+    "price": 45.0,
     "sizes": [
      "L"
     ],
@@ -357,7 +357,7 @@
    "uk": {
     "full_price": 45.0,
     "listing_sold_out": false,
-    "price": 31.0,
+    "price": 45.0,
     "sizes": [
      "M",
      "L",
@@ -371,9 +371,9 @@
    "color": "000",
    "color_name": "Assorted",
    "de": {
-    "checked": "2026-12-04",
+    "checked": "2026-12-08",
     "full_price": 65.0,
-    "price": 49.0,
+    "price": 32.0,
     "slug": "jaded-london-reversible-varsity-graphic-tee"
    },
    "first_seen": "2026-10-11",
@@ -383,7 +383,7 @@
    "uk": {
     "full_price": 50.0,
     "listing_sold_out": false,
-    "price": 40.0,
+    "price": 25.0,
     "sizes": [
      "S",
      "M",
@@ -918,9 +918,9 @@
    "color": "040",
    "color_name": "Blue",
    "de": {
-    "checked": "2026-12-03",
+    "checked": "2026-12-08",
     "full_price": 109.0,
-    "price": 85.0,
+    "price": 75.0,
     "slug": "jaded-london-stars-stripes-colossus-jeans"
    },
    "first_seen": "2026-10-11",
@@ -930,7 +930,7 @@
    "uk": {
     "full_price": 85.0,
     "listing_sold_out": false,
-    "price": 68.0,
+    "price": 59.0,
     "sizes": [
      "30",
      "32",
@@ -944,9 +944,9 @@
    "color": "001",
    "color_name": "Black",
    "de": {
-    "checked": "2026-12-07",
+    "checked": "2026-12-08",
     "full_price": 109.0,
-    "price": 85.0,
+    "price": 75.0,
     "slug": "jaded-london-wasted-youth-xl-colossus-jeans"
    },
    "first_seen": "2026-10-11",
@@ -956,7 +956,7 @@
    "uk": {
     "full_price": 85.0,
     "listing_sold_out": false,
-    "price": 68.0,
+    "price": 59.0,
     "sizes": [
      "34"
     ],
@@ -996,7 +996,7 @@
    "de": {
     "checked": "2026-12-08",
     "full_price": 109.0,
-    "price": 85.0,
+    "price": 49.0,
     "slug": "jaded-london-jude-blue-mid-wash-bootcut-jeans"
    },
    "first_seen": "2026-10-11",
@@ -1006,7 +1006,7 @@
    "uk": {
     "full_price": 85.0,
     "listing_sold_out": false,
-    "price": 68.0,
+    "price": 42.0,
     "sizes": [
      "28",
      "30",
@@ -1022,9 +1022,9 @@
    "color": "040",
    "color_name": "Blue",
    "de": {
-    "checked": "2026-11-26",
+    "checked": "2026-12-08",
     "full_price": 109.0,
-    "price": 85.0,
+    "price": 75.0,
     "slug": "jaded-london-italy-muse-straight-leg-jeans"
    },
    "first_seen": "2026-10-11",
@@ -1034,7 +1034,7 @@
    "uk": {
     "full_price": 85.0,
     "listing_sold_out": false,
-    "price": 68.0,
+    "price": 59.0,
     "sizes": [
      "34",
      "36"
@@ -1063,7 +1063,7 @@
    "color": "060",
    "color_name": "Red",
    "de": {
-    "checked": "2026-12-02",
+    "checked": "2026-12-08",
     "full_price": 65.0,
     "price": 45.0,
     "slug": "jaded-london-red-sport-stripe-monster-jogger-shorts2"
@@ -1077,6 +1077,7 @@
     "listing_sold_out": false,
     "price": 35.0,
     "sizes": [
+     "XS",
      "XL"
     ],
     "slug": "jaded-london-red-sport-stripe-monster-jogger-shorts2",
@@ -1220,9 +1221,9 @@
    "color": "004",
    "color_name": "Grey",
    "de": {
-    "checked": "2026-12-03",
+    "checked": "2026-12-08",
     "full_price": 129.0,
-    "price": 89.0,
+    "price": 75.0,
     "slug": "jaded-london-grey-multi-badge-colossus-jeans"
    },
    "first_seen": "2026-10-16",
@@ -1232,7 +1233,7 @@
    "uk": {
     "full_price": 100.0,
     "listing_sold_out": false,
-    "price": 70.0,
+    "price": 60.0,
     "sizes": [
      "26",
      "28",
@@ -1635,6 +1636,6 @@
    }
   }
  },
- "last_size_check": "2026-12-08T04:01:47.801162+00:00",
+ "last_size_check": "2026-12-08T15:47:21.052478+00:00",
  "version": 2
 }
