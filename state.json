@@ -2,7 +2,7 @@
  "credits": {
   "period": "2026-12-1",
   "used": {
-   "№1": 424
+   "№1": 454
   },
   "warned": []
  },
@@ -150,7 +150,6 @@
     "listing_sold_out": false,
     "price": 31.0,
     "sizes": [
-     "L",
      "XL"
     ],
     "slug": "jaded-london-washed-black-haze-henley-tee",
@@ -943,7 +942,7 @@
    "color": "040",
    "color_name": "Blue",
    "de": {
-    "checked": "2026-12-08",
+    "checked": "2026-12-11",
     "full_price": 109.0,
     "price": 75.0,
     "slug": "jaded-london-stars-stripes-colossus-jeans"
@@ -958,7 +957,8 @@
     "price": 59.0,
     "sizes": [
      "30",
-     "32"
+     "32",
+     "34"
     ],
     "slug": "jaded-london-stars-stripes-colossus-jeans",
     "sold_out": false
@@ -1031,7 +1031,6 @@
     "listing_sold_out": false,
     "price": 42.0,
     "sizes": [
-     "28",
      "30",
      "32",
      "34",
@@ -1654,6 +1653,6 @@
    }
   }
  },
- "last_size_check": "2026-12-11T00:31:33.675227+00:00",
+ "last_size_check": "2026-12-11T20:32:34.670542+00:00",
  "version": 2
 }
