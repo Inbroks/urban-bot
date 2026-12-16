@@ -2,7 +2,7 @@
  "credits": {
   "period": "2026-12-2",
   "used": {
-   "№2": 25
+   "№2": 55
   },
   "warned": []
  },
@@ -316,7 +316,7 @@
    "color": "041",
    "color_name": "Navy",
    "de": {
-    "checked": "2026-12-09",
+    "checked": "2026-12-16",
     "full_price": 55.0,
     "price": 35.0,
     "slug": "jaded-london-navy-star-sun-faded-graphic-tee"
@@ -330,7 +330,8 @@
     "listing_sold_out": false,
     "price": 31.0,
     "sizes": [
-     "L"
+     "L",
+     "XL"
     ],
     "slug": "jaded-london-navy-star-sun-faded-graphic-tee",
     "sold_out": false
@@ -939,7 +940,7 @@
    "color": "040",
    "color_name": "Blue",
    "de": {
-    "checked": "2026-12-11",
+    "checked": "2026-12-16",
     "full_price": 109.0,
     "price": 75.0,
     "slug": "jaded-london-stars-stripes-colossus-jeans"
@@ -953,7 +954,9 @@
     "listing_sold_out": false,
     "price": 59.0,
     "sizes": [
-     "32"
+     "30",
+     "32",
+     "34"
     ],
     "slug": "jaded-london-stars-stripes-colossus-jeans",
     "sold_out": false
@@ -1078,14 +1081,13 @@
    "color": "060",
    "color_name": "Red",
    "de": {
-    "checked": "2026-12-09",
+    "checked": "2026-12-16",
     "full_price": 65.0,
     "price": 45.0,
     "slug": "jaded-london-red-sport-stripe-monster-jogger-shorts2"
    },
    "first_seen": "2026-10-11",
-   "last_seen": "2026-12-12",
-   "missing": true,
+   "last_seen": "2026-12-16",
    "name": "Jaded London Red Sport Stripe Monster Jogger Shorts",
    "style": "0283382100042",
    "uk": {
@@ -1093,7 +1095,7 @@
     "listing_sold_out": false,
     "price": 35.0,
     "sizes": [
-     "L"
+     "XL"
     ],
     "slug": "jaded-london-red-sport-stripe-monster-jogger-shorts2",
     "sold_out": false
@@ -1103,20 +1105,19 @@
    "color": "030",
    "color_name": "Green",
    "de": {
-    "checked": "2026-12-03",
+    "checked": "2026-12-16",
     "full_price": 89.0,
-    "price": 49.0,
+    "price": 59.0,
     "slug": "jaded-london-green-divine-airbrush-straight-leg-joggers2"
    },
    "first_seen": "2026-10-11",
-   "last_seen": "2026-12-07",
-   "missing": true,
+   "last_seen": "2026-12-16",
    "name": "Jaded London Green Divine Airbrush Straight Leg Joggers",
    "style": "0283382100046",
    "uk": {
     "full_price": 70.0,
     "listing_sold_out": false,
-    "price": 42.0,
+    "price": 49.0,
     "sizes": [
      "L"
     ],
@@ -1128,7 +1129,7 @@
    "color": "040",
    "color_name": "Blue",
    "de": {
-    "checked": "2026-12-12",
+    "checked": "2026-12-16",
     "full_price": 89.0,
     "price": 59.0,
     "slug": "jaded-london-blue-divine-airbrush-joggers"
@@ -1142,6 +1143,7 @@
     "listing_sold_out": false,
     "price": 49.0,
     "sizes": [
+     "M",
      "XL"
     ],
     "slug": "jaded-london-blue-divine-airbrush-joggers",
@@ -1644,6 +1646,6 @@
    }
   }
  },
- "last_size_check": "2026-12-16T02:32:05.721387+00:00",
+ "last_size_check": "2026-12-16T15:08:19.504083+00:00",
  "version": 2
 }
