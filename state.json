@@ -3,7 +3,7 @@
   "period": "2026-12-2",
   "used": {
    "№1": 1,
-   "№2": 139
+   "№2": 164
   },
   "warned": []
  },
@@ -173,7 +173,6 @@
     "listing_sold_out": false,
     "price": 30.0,
     "sizes": [
-     "S",
      "M",
      "L",
      "XL"
@@ -944,6 +943,7 @@
    },
    "first_seen": "2026-10-11",
    "last_seen": "2026-12-18",
+   "missing": true,
    "name": "Jaded London Stars & Stripes Colossus Jeans",
    "style": "0283382100029",
    "uk": {
@@ -1024,7 +1024,6 @@
     "listing_sold_out": false,
     "price": 42.0,
     "sizes": [
-     "30",
      "34",
      "36"
     ],
@@ -1243,12 +1242,9 @@
     "full_price": 100.0,
     "listing_sold_out": false,
     "price": 60.0,
-    "sizes": [
-     "26",
-     "28"
-    ],
+    "sizes": [],
     "slug": "jaded-london-grey-multi-badge-colossus-jeans",
-    "sold_out": false
+    "sold_out": true
    }
   },
   "0283382100052_093": {
@@ -1643,6 +1639,6 @@
    }
   }
  },
- "last_size_check": "2026-12-18T10:23:06.358984+00:00",
+ "last_size_check": "2026-12-18T20:44:13.966320+00:00",
  "version": 2
 }
