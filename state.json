@@ -3,7 +3,7 @@
   "period": "2026-12-2",
   "used": {
    "№1": 1,
-   "№2": 112
+   "№2": 138
   },
   "warned": []
  },
@@ -276,7 +276,6 @@
     "listing_sold_out": false,
     "price": 38.0,
     "sizes": [
-     "L",
      "XL"
     ],
     "slug": "jaded-london-charcoal-waffle-henley-long-sleeve-tee",
@@ -515,7 +514,6 @@
     "listing_sold_out": false,
     "price": 28.0,
     "sizes": [
-     "S",
      "M",
      "L",
      "XL"
@@ -953,7 +951,6 @@
     "listing_sold_out": false,
     "price": 59.0,
     "sizes": [
-     "30",
      "32",
      "34"
     ],
@@ -1646,6 +1643,6 @@
    }
   }
  },
- "last_size_check": "2026-12-17T21:26:27.045818+00:00",
+ "last_size_check": "2026-12-18T10:23:06.358984+00:00",
  "version": 2
 }
