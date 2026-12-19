@@ -3,7 +3,7 @@
   "period": "2026-12-2",
   "used": {
    "№1": 1,
-   "№2": 165
+   "№2": 189
   },
   "warned": []
  },
@@ -452,6 +452,7 @@
    },
    "first_seen": "2026-10-11",
    "last_seen": "2026-12-19",
+   "missing": true,
    "name": "Jaded London Green Waffle Long Sleeve Henley Tee",
    "style": "0281382100032",
    "uk": {
@@ -1236,6 +1237,7 @@
    },
    "first_seen": "2026-10-16",
    "last_seen": "2026-12-19",
+   "missing": true,
    "name": "Jaded London Grey Multi Badge Colossus Jeans",
    "style": "0283382100051",
    "uk": {
@@ -1639,6 +1641,6 @@
    }
   }
  },
- "last_size_check": "2026-12-18T20:44:13.966320+00:00",
+ "last_size_check": "2026-12-19T09:53:38.658291+00:00",
  "version": 2
 }
