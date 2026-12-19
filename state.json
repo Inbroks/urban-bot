@@ -3,7 +3,7 @@
   "period": "2026-12-2",
   "used": {
    "№1": 1,
-   "№2": 190
+   "№2": 216
   },
   "warned": []
  },
@@ -46,6 +46,7 @@
    },
    "first_seen": "2026-10-11",
    "last_seen": "2026-12-19",
+   "missing": true,
    "name": "Jaded London Make Noise Spliced Graphic Tee",
    "style": "0281382100010",
    "uk": {
@@ -445,14 +446,13 @@
    "color": "230",
    "color_name": "Green",
    "de": {
-    "checked": "2026-12-03",
+    "checked": "2026-12-19",
     "full_price": 59.0,
     "price": 59.0,
     "slug": "jaded-london-green-waffle-long-sleeve-henley-tee"
    },
    "first_seen": "2026-10-11",
    "last_seen": "2026-12-19",
-   "missing": true,
    "name": "Jaded London Green Waffle Long Sleeve Henley Tee",
    "style": "0281382100032",
    "uk": {
@@ -460,10 +460,7 @@
     "listing_sold_out": false,
     "price": 48.0,
     "sizes": [
-     "S",
-     "M",
-     "L",
-     "XL"
+     "M"
     ],
     "slug": "jaded-london-green-waffle-long-sleeve-henley-tee",
     "sold_out": false
@@ -1100,14 +1097,13 @@
    "color": "030",
    "color_name": "Green",
    "de": {
-    "checked": "2026-12-16",
+    "checked": "2026-12-19",
     "full_price": 89.0,
     "price": 59.0,
     "slug": "jaded-london-green-divine-airbrush-straight-leg-joggers2"
    },
    "first_seen": "2026-10-11",
-   "last_seen": "2026-12-16",
-   "missing": true,
+   "last_seen": "2026-12-19",
    "name": "Jaded London Green Divine Airbrush Straight Leg Joggers",
    "style": "0283382100046",
    "uk": {
@@ -1115,7 +1111,7 @@
     "listing_sold_out": false,
     "price": 49.0,
     "sizes": [
-     "L"
+     "M"
     ],
     "slug": "jaded-london-green-divine-airbrush-straight-leg-joggers2",
     "sold_out": false
@@ -1641,6 +1637,6 @@
    }
   }
  },
- "last_size_check": "2026-12-19T09:53:38.658291+00:00",
+ "last_size_check": "2026-12-19T19:13:58.483305+00:00",
  "version": 2
 }
