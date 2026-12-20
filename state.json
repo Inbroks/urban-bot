@@ -3,7 +3,7 @@
   "period": "2026-12-2",
   "used": {
    "№1": 1,
-   "№2": 248
+   "№2": 252
   },
   "warned": []
  },
@@ -46,6 +46,7 @@
    },
    "first_seen": "2026-10-11",
    "last_seen": "2026-12-20",
+   "missing": true,
    "name": "Jaded London Make Noise Spliced Graphic Tee",
    "style": "0281382100010",
    "uk": {
@@ -1093,14 +1094,13 @@
    "color": "030",
    "color_name": "Green",
    "de": {
-    "checked": "2026-12-19",
+    "checked": "2026-12-20",
     "full_price": 89.0,
     "price": 59.0,
     "slug": "jaded-london-green-divine-airbrush-straight-leg-joggers2"
    },
    "first_seen": "2026-10-11",
-   "last_seen": "2026-12-19",
-   "missing": true,
+   "last_seen": "2026-12-20",
    "name": "Jaded London Green Divine Airbrush Straight Leg Joggers",
    "style": "0283382100046",
    "uk": {
