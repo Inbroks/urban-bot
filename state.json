@@ -3,7 +3,7 @@
   "period": "2026-12-2",
   "used": {
    "№1": 1,
-   "№2": 252
+   "№2": 275
   },
   "warned": []
  },
@@ -453,6 +453,7 @@
    },
    "first_seen": "2026-10-11",
    "last_seen": "2026-12-20",
+   "missing": true,
    "name": "Jaded London Green Waffle Long Sleeve Henley Tee",
    "style": "0281382100032",
    "uk": {
@@ -511,7 +512,6 @@
     "listing_sold_out": false,
     "price": 28.0,
     "sizes": [
-     "M",
      "L"
     ],
     "slug": "jaded-london-green-cropped-long-sleeve-graphic-tee",
@@ -889,6 +889,7 @@
    },
    "first_seen": "2026-10-11",
    "last_seen": "2026-12-20",
+   "missing": true,
    "name": "Jaded London Barrel Monster Joggers",
    "style": "0283382100027",
    "uk": {
@@ -1101,6 +1102,7 @@
    },
    "first_seen": "2026-10-11",
    "last_seen": "2026-12-20",
+   "missing": true,
    "name": "Jaded London Green Divine Airbrush Straight Leg Joggers",
    "style": "0283382100046",
    "uk": {
@@ -1125,6 +1127,7 @@
    },
    "first_seen": "2026-10-23",
    "last_seen": "2026-12-20",
+   "missing": true,
    "name": "Jaded London Blue Divine Airbrush Joggers",
    "style": "0283382100047",
    "uk": {
@@ -1181,7 +1184,6 @@
     "listing_sold_out": false,
     "price": 45.0,
     "sizes": [
-     "S",
      "M",
      "L",
      "XL"
@@ -1632,6 +1634,6 @@
    }
   }
  },
- "last_size_check": "2026-12-20T09:57:13.893597+00:00",
+ "last_size_check": "2026-12-20T19:49:55.235671+00:00",
  "version": 2
 }
