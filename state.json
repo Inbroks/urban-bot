@@ -3,7 +3,7 @@
   "period": "2026-12-2",
   "used": {
    "№1": 1,
-   "№2": 276
+   "№2": 301
   },
   "warned": []
  },
@@ -39,14 +39,13 @@
    "color": "048",
    "color_name": "Light Blue",
    "de": {
-    "checked": "2026-12-20",
+    "checked": "2026-12-21",
     "full_price": 55.0,
     "price": 25.0,
     "slug": "jaded-london-make-noise-spliced-t-shirt2"
    },
    "first_seen": "2026-10-11",
-   "last_seen": "2026-12-20",
-   "missing": true,
+   "last_seen": "2026-12-21",
    "name": "Jaded London Make Noise Spliced Graphic Tee",
    "style": "0281382100010",
    "uk": {
@@ -262,7 +261,7 @@
    "color": "004",
    "color_name": "Grey",
    "de": {
-    "checked": "2026-12-09",
+    "checked": "2026-12-21",
     "full_price": 59.0,
     "price": 45.0,
     "slug": "jaded-london-charcoal-waffle-henley-long-sleeve-tee"
@@ -276,6 +275,7 @@
     "listing_sold_out": false,
     "price": 38.0,
     "sizes": [
+     "S",
      "XL"
     ],
     "slug": "jaded-london-charcoal-waffle-henley-long-sleeve-tee",
@@ -381,8 +381,7 @@
     "sizes": [
      "S",
      "M",
-     "L",
-     "XL"
+     "L"
     ],
     "slug": "jaded-london-reversible-varsity-graphic-tee",
     "sold_out": false
@@ -1634,6 +1633,6 @@
    }
   }
  },
- "last_size_check": "2026-12-20T19:49:55.235671+00:00",
+ "last_size_check": "2026-12-21T11:34:39.892039+00:00",
  "version": 2
 }
