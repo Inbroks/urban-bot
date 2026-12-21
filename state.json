@@ -3,7 +3,7 @@
   "period": "2026-12-2",
   "used": {
    "№1": 1,
-   "№2": 301
+   "№2": 328
   },
   "warned": []
  },
@@ -135,7 +135,7 @@
    "color": "001",
    "color_name": "Black",
    "de": {
-    "checked": "2026-12-08",
+    "checked": "2026-12-21",
     "full_price": 55.0,
     "price": 35.0,
     "slug": "jaded-london-washed-black-haze-henley-tee"
@@ -149,6 +149,7 @@
     "listing_sold_out": false,
     "price": 31.0,
     "sizes": [
+     "L",
      "XL"
     ],
     "slug": "jaded-london-washed-black-haze-henley-tee",
@@ -275,7 +276,6 @@
     "listing_sold_out": false,
     "price": 38.0,
     "sizes": [
-     "S",
      "XL"
     ],
     "slug": "jaded-london-charcoal-waffle-henley-long-sleeve-tee",
@@ -1119,14 +1119,13 @@
    "color": "040",
    "color_name": "Blue",
    "de": {
-    "checked": "2026-12-20",
+    "checked": "2026-12-21",
     "full_price": 89.0,
     "price": 59.0,
     "slug": "jaded-london-blue-divine-airbrush-joggers"
    },
    "first_seen": "2026-10-23",
-   "last_seen": "2026-12-20",
-   "missing": true,
+   "last_seen": "2026-12-21",
    "name": "Jaded London Blue Divine Airbrush Joggers",
    "style": "0283382100047",
    "uk": {
@@ -1222,21 +1221,22 @@
    "color": "004",
    "color_name": "Grey",
    "de": {
-    "checked": "2026-12-15",
+    "checked": "2026-12-21",
     "full_price": 129.0,
     "price": 75.0,
     "slug": "jaded-london-grey-multi-badge-colossus-jeans"
    },
    "first_seen": "2026-10-16",
-   "last_seen": "2026-12-19",
-   "missing": true,
+   "last_seen": "2026-12-21",
    "name": "Jaded London Grey Multi Badge Colossus Jeans",
    "style": "0283382100051",
    "uk": {
     "full_price": 100.0,
     "listing_sold_out": false,
     "price": 60.0,
-    "sizes": [],
+    "sizes": [
+     "30"
+    ],
     "slug": "jaded-london-grey-multi-badge-colossus-jeans",
     "sold_out": false
    }
@@ -1633,6 +1633,6 @@
    }
   }
  },
- "last_size_check": "2026-12-21T11:34:39.892039+00:00",
+ "last_size_check": "2026-12-21T20:52:31.330806+00:00",
  "version": 2
 }
