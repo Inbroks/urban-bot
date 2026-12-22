@@ -3,7 +3,7 @@
   "period": "2026-12-2",
   "used": {
    "№1": 1,
-   "№2": 329
+   "№2": 356
   },
   "warned": []
  },
@@ -263,7 +263,7 @@
    "color": "004",
    "color_name": "Grey",
    "de": {
-    "checked": "2026-12-21",
+    "checked": "2026-12-22",
     "full_price": 59.0,
     "price": 45.0,
     "slug": "jaded-london-charcoal-waffle-henley-long-sleeve-tee"
@@ -277,6 +277,7 @@
     "listing_sold_out": false,
     "price": 38.0,
     "sizes": [
+     "S",
      "XL"
     ],
     "slug": "jaded-london-charcoal-waffle-henley-long-sleeve-tee",
@@ -1095,14 +1096,13 @@
    "color": "030",
    "color_name": "Green",
    "de": {
-    "checked": "2026-12-20",
+    "checked": "2026-12-22",
     "full_price": 89.0,
     "price": 59.0,
     "slug": "jaded-london-green-divine-airbrush-straight-leg-joggers2"
    },
    "first_seen": "2026-10-11",
-   "last_seen": "2026-12-20",
-   "missing": true,
+   "last_seen": "2026-12-22",
    "name": "Jaded London Green Divine Airbrush Straight Leg Joggers",
    "style": "0283382100046",
    "uk": {
@@ -1110,7 +1110,7 @@
     "listing_sold_out": false,
     "price": 49.0,
     "sizes": [
-     "M"
+     "XS"
     ],
     "slug": "jaded-london-green-divine-airbrush-straight-leg-joggers2",
     "sold_out": false
@@ -1222,7 +1222,7 @@
    "color": "004",
    "color_name": "Grey",
    "de": {
-    "checked": "2026-12-21",
+    "checked": "2026-12-22",
     "full_price": 129.0,
     "price": 75.0,
     "slug": "jaded-london-grey-multi-badge-colossus-jeans"
@@ -1236,6 +1236,7 @@
     "listing_sold_out": false,
     "price": 60.0,
     "sizes": [
+     "26",
      "30"
     ],
     "slug": "jaded-london-grey-multi-badge-colossus-jeans",
@@ -1634,6 +1635,6 @@
    }
   }
  },
- "last_size_check": "2026-12-21T20:52:31.330806+00:00",
+ "last_size_check": "2026-12-22T11:04:22.859473+00:00",
  "version": 2
 }
