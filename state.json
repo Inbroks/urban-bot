@@ -3,7 +3,7 @@
   "period": "2026-12-2",
   "used": {
    "№1": 1,
-   "№2": 356
+   "№2": 382
   },
   "warned": []
  },
@@ -194,6 +194,7 @@
    },
    "first_seen": "2026-10-11",
    "last_seen": "2026-12-22",
+   "missing": true,
    "name": "Jaded London Green Star Sun Faded T-Shirt",
    "style": "0281382100020",
    "uk": {
@@ -1103,6 +1104,7 @@
    },
    "first_seen": "2026-10-11",
    "last_seen": "2026-12-22",
+   "missing": true,
    "name": "Jaded London Green Divine Airbrush Straight Leg Joggers",
    "style": "0283382100046",
    "uk": {
@@ -1127,6 +1129,7 @@
    },
    "first_seen": "2026-10-23",
    "last_seen": "2026-12-22",
+   "missing": true,
    "name": "Jaded London Blue Divine Airbrush Joggers",
    "style": "0283382100047",
    "uk": {
@@ -1236,8 +1239,7 @@
     "listing_sold_out": false,
     "price": 60.0,
     "sizes": [
-     "26",
-     "30"
+     "26"
     ],
     "slug": "jaded-london-grey-multi-badge-colossus-jeans",
     "sold_out": false
@@ -1439,6 +1441,34 @@
     "sold_out": false
    }
   },
+  "0283382100063_092": {
+   "color": "092",
+   "color_name": "Light Blue",
+   "de": {
+    "checked": "2026-12-22",
+    "full_price": 115.0,
+    "price": 115.0,
+    "slug": "jaded-london-boxer-xl-colossus-jeans"
+   },
+   "first_seen": "2026-12-22",
+   "last_seen": "2026-12-22",
+   "name": "Jaded London Boxer XL Colossus Jeans",
+   "style": "0283382100063",
+   "uk": {
+    "full_price": 90.0,
+    "listing_sold_out": false,
+    "price": 90.0,
+    "sizes": [
+     "28",
+     "30",
+     "32",
+     "34",
+     "36"
+    ],
+    "slug": "jaded-london-boxer-xl-colossus-jeans",
+    "sold_out": false
+   }
+  },
   "0283382100064_091": {
    "color": "091",
    "color_name": "Indigo",
@@ -1635,6 +1665,6 @@
    }
   }
  },
- "last_size_check": "2026-12-22T11:04:22.859473+00:00",
+ "last_size_check": "2026-12-22T18:08:04.300138+00:00",
  "version": 2
 }
