@@ -3,7 +3,7 @@
   "period": "2026-12-2",
   "used": {
    "№1": 1,
-   "№2": 407
+   "№2": 432
   },
   "warned": []
  },
@@ -1072,7 +1072,7 @@
    "color": "060",
    "color_name": "Red",
    "de": {
-    "checked": "2026-12-16",
+    "checked": "2026-12-23",
     "full_price": 65.0,
     "price": 45.0,
     "slug": "jaded-london-red-sport-stripe-monster-jogger-shorts2"
@@ -1086,6 +1086,7 @@
     "listing_sold_out": false,
     "price": 35.0,
     "sizes": [
+     "S",
      "XL"
     ],
     "slug": "jaded-london-red-sport-stripe-monster-jogger-shorts2",
@@ -1662,8 +1663,35 @@
     "slug": "jaded-london-camo-ripstop-field-jacket",
     "sold_out": false
    }
+  },
+  "0284382100010_060": {
+   "color": "060",
+   "color_name": "Red",
+   "de": {
+    "checked": "2026-12-23",
+    "full_price": 209.0,
+    "price": 209.0,
+    "slug": "jaded-london-burgundy-phantom-puffer-jacket"
+   },
+   "first_seen": "2026-12-23",
+   "last_seen": "2026-12-23",
+   "name": "Jaded London Burgundy Phantom Puffer Jacket",
+   "style": "0284382100010",
+   "uk": {
+    "full_price": 165.0,
+    "listing_sold_out": false,
+    "price": 165.0,
+    "sizes": [
+     "S",
+     "M",
+     "L",
+     "XL"
+    ],
+    "slug": "jaded-london-burgundy-phantom-puffer-jacket",
+    "sold_out": false
+   }
   }
  },
- "last_size_check": "2026-12-23T11:13:53.969445+00:00",
+ "last_size_check": "2026-12-23T18:04:38.633315+00:00",
  "version": 2
 }
