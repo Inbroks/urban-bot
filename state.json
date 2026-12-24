@@ -3,7 +3,7 @@
   "period": "2026-12-2",
   "used": {
    "№1": 1,
-   "№2": 433
+   "№2": 455
   },
   "warned": []
  },
@@ -331,7 +331,6 @@
     "listing_sold_out": false,
     "price": 24.0,
     "sizes": [
-     "L",
      "XL"
     ],
     "slug": "jaded-london-navy-star-sun-faded-graphic-tee",
@@ -1086,7 +1085,6 @@
     "listing_sold_out": false,
     "price": 35.0,
     "sizes": [
-     "S",
      "XL"
     ],
     "slug": "jaded-london-red-sport-stripe-monster-jogger-shorts2",
@@ -1232,6 +1230,7 @@
    },
    "first_seen": "2026-10-16",
    "last_seen": "2026-12-24",
+   "missing": true,
    "name": "Jaded London Grey Multi Badge Colossus Jeans",
    "style": "0283382100051",
    "uk": {
@@ -1266,8 +1265,7 @@
      "28",
      "30",
      "32",
-     "34",
-     "36"
+     "34"
     ],
     "slug": "jaded-london-mud-wash-blue-jude-bootcut-jeans",
     "sold_out": false
@@ -1692,6 +1690,6 @@
    }
   }
  },
- "last_size_check": "2026-12-23T18:04:38.633315+00:00",
+ "last_size_check": "2026-12-24T11:12:55.688100+00:00",
  "version": 2
 }
