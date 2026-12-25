@@ -3,7 +3,7 @@
   "period": "2026-12-2",
   "used": {
    "№1": 1,
-   "№2": 479
+   "№2": 501
   },
   "warned": []
  },
@@ -151,7 +151,6 @@
     "listing_sold_out": false,
     "price": 31.0,
     "sizes": [
-     "L",
      "XL"
     ],
     "slug": "jaded-london-washed-black-haze-henley-tee",
@@ -1691,6 +1690,6 @@
    }
   }
  },
- "last_size_check": "2026-12-24T22:33:47.113745+00:00",
+ "last_size_check": "2026-12-25T11:22:20.109409+00:00",
  "version": 2
 }
