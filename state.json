@@ -3,7 +3,7 @@
   "period": "2026-12-2",
   "used": {
    "№1": 1,
-   "№2": 524
+   "№2": 547
   },
   "warned": []
  },
@@ -353,7 +353,6 @@
     "listing_sold_out": false,
     "price": 24.0,
     "sizes": [
-     "M",
      "L",
      "XL"
     ],
@@ -504,6 +503,7 @@
    },
    "first_seen": "2026-10-11",
    "last_seen": "2026-12-26",
+   "missing": true,
    "name": "Jaded London Green Cropped Long Sleeve Graphic Tee",
    "style": "0281382100037",
    "uk": {
@@ -1609,9 +1609,9 @@
    "color": "030",
    "color_name": "Green",
    "de": {
-    "checked": "2026-11-26",
+    "checked": "2026-12-26",
     "full_price": 115.0,
-    "price": 69.0,
+    "price": 79.0,
     "slug": "jaded-london-asymmetric-fencing-jacket"
    },
    "first_seen": "2026-11-12",
@@ -1621,13 +1621,9 @@
    "uk": {
     "full_price": 90.0,
     "listing_sold_out": false,
-    "price": 90.0,
+    "price": 63.0,
     "sizes": [
-     "XS",
-     "S",
-     "M",
-     "L",
-     "XL"
+     "L"
     ],
     "slug": "jaded-london-asymmetric-fencing-jacket",
     "sold_out": false
@@ -1688,6 +1684,6 @@
    }
   }
  },
- "last_size_check": "2026-12-25T22:32:55.056835+00:00",
+ "last_size_check": "2026-12-26T10:50:34.651142+00:00",
  "version": 2
 }
