@@ -3,7 +3,7 @@
   "period": "2026-12-2",
   "used": {
    "№1": 1,
-   "№2": 548
+   "№2": 568
   },
   "warned": []
  },
@@ -1077,6 +1077,7 @@
    },
    "first_seen": "2026-10-11",
    "last_seen": "2026-12-26",
+   "missing": true,
    "name": "Jaded London Red Sport Stripe Monster Jogger Shorts",
    "style": "0283382100042",
    "uk": {
@@ -1685,6 +1686,6 @@
    }
   }
  },
- "last_size_check": "2026-12-26T10:50:34.651142+00:00",
+ "last_size_check": "2026-12-26T20:39:39.137928+00:00",
  "version": 2
 }
