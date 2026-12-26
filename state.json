@@ -3,7 +3,7 @@
   "period": "2026-12-2",
   "used": {
    "№1": 1,
-   "№2": 547
+   "№2": 548
   },
   "warned": []
  },
@@ -322,6 +322,7 @@
    },
    "first_seen": "2026-10-11",
    "last_seen": "2026-12-26",
+   "missing": true,
    "name": "Jaded London Navy Star Sun Faded Graphic Tee",
    "style": "0281382100026",
    "uk": {
