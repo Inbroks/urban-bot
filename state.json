@@ -3,7 +3,7 @@
   "period": "2026-12-2",
   "used": {
    "№1": 1,
-   "№2": 569
+   "№2": 590
   },
   "warned": []
  },
@@ -301,7 +301,6 @@
     "listing_sold_out": false,
     "price": 25.0,
     "sizes": [
-     "XS",
      "S",
      "M",
      "L",
@@ -354,8 +353,7 @@
     "listing_sold_out": false,
     "price": 24.0,
     "sizes": [
-     "L",
-     "XL"
+     "L"
     ],
     "slug": "jaded-london-yellow-heart-printed-tee",
     "sold_out": false
@@ -432,7 +430,6 @@
     "listing_sold_out": false,
     "price": 15.0,
     "sizes": [
-     "S",
      "M",
      "L",
      "XL"
@@ -1170,9 +1167,9 @@
    "color": "041",
    "color_name": "Navy",
    "de": {
-    "checked": "2026-12-09",
+    "checked": "2026-12-27",
     "full_price": 95.0,
-    "price": 45.0,
+    "price": 39.0,
     "slug": "jaded-london-striped-applique-joggers"
    },
    "first_seen": "2026-10-16",
@@ -1184,6 +1181,7 @@
     "listing_sold_out": false,
     "price": 45.0,
     "sizes": [
+     "S",
      "M",
      "L",
      "XL"
@@ -1611,7 +1609,7 @@
    "color": "030",
    "color_name": "Green",
    "de": {
-    "checked": "2026-12-26",
+    "checked": "2026-12-27",
     "full_price": 115.0,
     "price": 79.0,
     "slug": "jaded-london-asymmetric-fencing-jacket"
@@ -1625,6 +1623,7 @@
     "listing_sold_out": false,
     "price": 63.0,
     "sizes": [
+     "S",
      "L"
     ],
     "slug": "jaded-london-asymmetric-fencing-jacket",
@@ -1686,6 +1685,6 @@
    }
   }
  },
- "last_size_check": "2026-12-26T20:39:39.137928+00:00",
+ "last_size_check": "2026-12-27T10:58:44.013030+00:00",
  "version": 2
 }
