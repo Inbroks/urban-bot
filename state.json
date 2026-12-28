@@ -3,7 +3,7 @@
   "period": "2026-12-2",
   "used": {
    "№1": 1,
-   "№2": 610
+   "№2": 630
   },
   "warned": []
  },
@@ -187,14 +187,13 @@
    "color": "030",
    "color_name": "Green",
    "de": {
-    "checked": "2026-12-23",
+    "checked": "2026-12-28",
     "full_price": 55.0,
     "price": 35.0,
     "slug": "jaded-london-green-star-sun-faded-t-shirt"
    },
    "first_seen": "2026-10-11",
-   "last_seen": "2026-12-27",
-   "missing": true,
+   "last_seen": "2026-12-28",
    "name": "Jaded London Green Star Sun Faded T-Shirt",
    "style": "0281382100020",
    "uk": {
@@ -1685,6 +1684,6 @@
    }
   }
  },
- "last_size_check": "2026-12-27T21:32:04.242808+00:00",
+ "last_size_check": "2026-12-28T12:51:24.880362+00:00",
  "version": 2
 }
