@@ -3,7 +3,7 @@
   "period": "2026-12-2",
   "used": {
    "№1": 1,
-   "№2": 649
+   "№2": 672
   },
   "warned": []
  },
@@ -194,6 +194,7 @@
    },
    "first_seen": "2026-10-11",
    "last_seen": "2026-12-29",
+   "missing": true,
    "name": "Jaded London Green Star Sun Faded T-Shirt",
    "style": "0281382100020",
    "uk": {
@@ -1117,14 +1118,13 @@
    "color": "040",
    "color_name": "Blue",
    "de": {
-    "checked": "2026-12-21",
+    "checked": "2026-12-29",
     "full_price": 89.0,
     "price": 59.0,
     "slug": "jaded-london-blue-divine-airbrush-joggers"
    },
    "first_seen": "2026-10-23",
-   "last_seen": "2026-12-22",
-   "missing": true,
+   "last_seen": "2026-12-29",
    "name": "Jaded London Blue Divine Airbrush Joggers",
    "style": "0283382100047",
    "uk": {
@@ -1622,7 +1622,6 @@
     "listing_sold_out": false,
     "price": 63.0,
     "sizes": [
-     "S",
      "L"
     ],
     "slug": "jaded-london-asymmetric-fencing-jacket",
@@ -1683,6 +1682,6 @@
    }
   }
  },
- "last_size_check": "2026-12-28T23:12:50.469256+00:00",
+ "last_size_check": "2026-12-29T12:03:17.381952+00:00",
  "version": 2
 }
