@@ -3,7 +3,7 @@
   "period": "2026-12-2",
   "used": {
    "№1": 1,
-   "№2": 718
+   "№2": 742
   },
   "warned": []
  },
@@ -137,7 +137,7 @@
    "color": "001",
    "color_name": "Black",
    "de": {
-    "checked": "2026-12-21",
+    "checked": "2026-12-30",
     "full_price": 55.0,
     "price": 35.0,
     "slug": "jaded-london-washed-black-haze-henley-tee"
@@ -151,6 +151,7 @@
     "listing_sold_out": false,
     "price": 31.0,
     "sizes": [
+     "S",
      "XL"
     ],
     "slug": "jaded-london-washed-black-haze-henley-tee",
@@ -340,7 +341,7 @@
    "color": "072",
    "color_name": "Yellow",
    "de": {
-    "checked": "2026-12-23",
+    "checked": "2026-12-30",
     "full_price": 55.0,
     "price": 35.0,
     "slug": "jaded-london-yellow-heart-printed-tee"
@@ -354,6 +355,7 @@
     "listing_sold_out": false,
     "price": 24.0,
     "sizes": [
+     "M",
      "L"
     ],
     "slug": "jaded-london-yellow-heart-printed-tee",
@@ -495,14 +497,13 @@
    "color": "030",
    "color_name": "Green",
    "de": {
-    "checked": "2026-12-09",
+    "checked": "2026-12-30",
     "full_price": 59.0,
     "price": 35.0,
     "slug": "jaded-london-green-cropped-long-sleeve-graphic-tee"
    },
    "first_seen": "2026-10-11",
-   "last_seen": "2026-12-26",
-   "missing": true,
+   "last_seen": "2026-12-30",
    "name": "Jaded London Green Cropped Long Sleeve Graphic Tee",
    "style": "0281382100037",
    "uk": {
@@ -510,7 +511,7 @@
     "listing_sold_out": false,
     "price": 28.0,
     "sizes": [
-     "L"
+     "S"
     ],
     "slug": "jaded-london-green-cropped-long-sleeve-graphic-tee",
     "sold_out": false
@@ -1679,6 +1680,6 @@
    }
   }
  },
- "last_size_check": "2026-12-30T11:36:52.611232+00:00",
+ "last_size_check": "2026-12-30T19:08:44.316176+00:00",
  "version": 2
 }
