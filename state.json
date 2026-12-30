@@ -3,7 +3,7 @@
   "period": "2026-12-2",
   "used": {
    "№1": 1,
-   "№2": 691
+   "№2": 718
   },
   "warned": []
  },
@@ -288,9 +288,9 @@
    "color": "000",
    "color_name": "Assorted",
    "de": {
-    "checked": "2026-12-23",
+    "checked": "2026-12-30",
     "full_price": 75.0,
-    "price": 35.0,
+    "price": 25.0,
     "slug": "jaded-london-adrenaline-checked-polo-shirt"
    },
    "first_seen": "2026-10-13",
@@ -300,7 +300,7 @@
    "uk": {
     "full_price": 60.0,
     "listing_sold_out": false,
-    "price": 25.0,
+    "price": 20.0,
     "sizes": [
      "S",
      "M",
@@ -441,14 +441,13 @@
    "color": "230",
    "color_name": "Green",
    "de": {
-    "checked": "2026-12-19",
+    "checked": "2026-12-30",
     "full_price": 59.0,
     "price": 59.0,
     "slug": "jaded-london-green-waffle-long-sleeve-henley-tee"
    },
    "first_seen": "2026-10-11",
-   "last_seen": "2026-12-20",
-   "missing": true,
+   "last_seen": "2026-12-30",
    "name": "Jaded London Green Waffle Long Sleeve Henley Tee",
    "style": "0281382100032",
    "uk": {
@@ -456,7 +455,10 @@
     "listing_sold_out": false,
     "price": 48.0,
     "sizes": [
-     "M"
+     "S",
+     "M",
+     "L",
+     "XL"
     ],
     "slug": "jaded-london-green-waffle-long-sleeve-henley-tee",
     "sold_out": false
@@ -878,22 +880,21 @@
    "color": "004",
    "color_name": "Grey",
    "de": {
-    "checked": "2026-12-20",
+    "checked": "2026-12-30",
     "full_price": 95.0,
-    "price": 55.0,
+    "price": 39.0,
     "slug": "jaded-london-barrel-monster-joggers"
    },
    "first_seen": "2026-10-11",
-   "last_seen": "2026-12-20",
-   "missing": true,
+   "last_seen": "2026-12-30",
    "name": "Jaded London Barrel Monster Joggers",
    "style": "0283382100027",
    "uk": {
     "full_price": 75.0,
     "listing_sold_out": false,
-    "price": 45.0,
+    "price": 36.0,
     "sizes": [
-     "L"
+     "XL"
     ],
     "slug": "jaded-london-barrel-monster-joggers",
     "sold_out": false
@@ -928,14 +929,13 @@
    "color": "040",
    "color_name": "Blue",
    "de": {
-    "checked": "2026-12-16",
+    "checked": "2026-12-30",
     "full_price": 109.0,
     "price": 75.0,
     "slug": "jaded-london-stars-stripes-colossus-jeans"
    },
    "first_seen": "2026-10-11",
-   "last_seen": "2026-12-18",
-   "missing": true,
+   "last_seen": "2026-12-30",
    "name": "Jaded London Stars & Stripes Colossus Jeans",
    "style": "0283382100029",
    "uk": {
@@ -943,8 +943,7 @@
     "listing_sold_out": false,
     "price": 59.0,
     "sizes": [
-     "32",
-     "34"
+     "32"
     ],
     "slug": "jaded-london-stars-stripes-colossus-jeans",
     "sold_out": false
@@ -1002,14 +1001,13 @@
    "color": "040",
    "color_name": "Blue",
    "de": {
-    "checked": "2026-12-18",
+    "checked": "2026-12-30",
     "full_price": 109.0,
     "price": 49.0,
     "slug": "jaded-london-jude-blue-mid-wash-bootcut-jeans"
    },
    "first_seen": "2026-10-11",
-   "last_seen": "2026-12-27",
-   "missing": true,
+   "last_seen": "2026-12-30",
    "name": "Jaded London Jude Blue Mid Wash Bootcut Jeans",
    "style": "0283382100033",
    "uk": {
@@ -1017,7 +1015,7 @@
     "listing_sold_out": false,
     "price": 42.0,
     "sizes": [
-     "36"
+     "32"
     ],
     "slug": "jaded-london-jude-blue-mid-wash-bootcut-jeans",
     "sold_out": false
@@ -1181,7 +1179,6 @@
     "listing_sold_out": false,
     "price": 45.0,
     "sizes": [
-     "M",
      "L"
     ],
     "slug": "jaded-london-striped-applique-joggers",
@@ -1219,14 +1216,13 @@
    "color": "004",
    "color_name": "Grey",
    "de": {
-    "checked": "2026-12-22",
+    "checked": "2026-12-30",
     "full_price": 129.0,
     "price": 75.0,
     "slug": "jaded-london-grey-multi-badge-colossus-jeans"
    },
    "first_seen": "2026-10-16",
-   "last_seen": "2026-12-24",
-   "missing": true,
+   "last_seen": "2026-12-30",
    "name": "Jaded London Grey Multi Badge Colossus Jeans",
    "style": "0283382100051",
    "uk": {
@@ -1234,7 +1230,8 @@
     "listing_sold_out": false,
     "price": 60.0,
     "sizes": [
-     "26"
+     "26",
+     "28"
     ],
     "slug": "jaded-london-grey-multi-badge-colossus-jeans",
     "sold_out": false
@@ -1607,7 +1604,7 @@
    "color": "030",
    "color_name": "Green",
    "de": {
-    "checked": "2026-12-27",
+    "checked": "2026-12-30",
     "full_price": 115.0,
     "price": 79.0,
     "slug": "jaded-london-asymmetric-fencing-jacket"
@@ -1621,6 +1618,7 @@
     "listing_sold_out": false,
     "price": 63.0,
     "sizes": [
+     "S",
      "L"
     ],
     "slug": "jaded-london-asymmetric-fencing-jacket",
@@ -1681,6 +1679,6 @@
    }
   }
  },
- "last_size_check": "2026-12-29T20:17:48.709925+00:00",
+ "last_size_check": "2026-12-30T11:36:52.611232+00:00",
  "version": 2
 }
