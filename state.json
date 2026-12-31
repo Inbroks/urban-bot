@@ -3,7 +3,7 @@
   "period": "2026-12-2",
   "used": {
    "№1": 1,
-   "№2": 745
+   "№2": 768
   },
   "warned": []
  },
@@ -227,7 +227,6 @@
     "listing_sold_out": false,
     "price": 21.0,
     "sizes": [
-     "S",
      "M",
      "L",
      "XL"
@@ -354,7 +353,6 @@
     "listing_sold_out": false,
     "price": 24.0,
     "sizes": [
-     "M",
      "L"
     ],
     "slug": "jaded-london-yellow-heart-printed-tee",
@@ -1173,6 +1171,7 @@
    },
    "first_seen": "2026-10-16",
    "last_seen": "2026-12-31",
+   "missing": true,
    "name": "Jaded London Striped Applique Joggers",
    "style": "0283382100050",
    "uk": {
@@ -1680,6 +1679,6 @@
    }
   }
  },
- "last_size_check": "2026-12-30T19:08:44.316176+00:00",
+ "last_size_check": "2026-12-31T11:58:04.175168+00:00",
  "version": 2
 }
