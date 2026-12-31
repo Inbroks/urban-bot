@@ -3,7 +3,7 @@
   "period": "2026-12-2",
   "used": {
    "№1": 1,
-   "№2": 768
+   "№2": 789
   },
   "warned": []
  },
@@ -322,6 +322,7 @@
    },
    "first_seen": "2026-10-11",
    "last_seen": "2026-12-31",
+   "missing": true,
    "name": "Jaded London Navy Star Sun Faded Graphic Tee",
    "style": "0281382100026",
    "uk": {
@@ -891,11 +892,9 @@
     "full_price": 75.0,
     "listing_sold_out": false,
     "price": 36.0,
-    "sizes": [
-     "XL"
-    ],
+    "sizes": [],
     "slug": "jaded-london-barrel-monster-joggers",
-    "sold_out": false
+    "sold_out": true
    }
   },
   "0283382100028_047": {
@@ -934,6 +933,7 @@
    },
    "first_seen": "2026-10-11",
    "last_seen": "2026-12-31",
+   "missing": true,
    "name": "Jaded London Stars & Stripes Colossus Jeans",
    "style": "0283382100029",
    "uk": {
@@ -1229,12 +1229,9 @@
     "full_price": 100.0,
     "listing_sold_out": false,
     "price": 60.0,
-    "sizes": [
-     "26",
-     "28"
-    ],
+    "sizes": [],
     "slug": "jaded-london-grey-multi-badge-colossus-jeans",
-    "sold_out": false
+    "sold_out": true
    }
   },
   "0283382100052_093": {
@@ -1618,8 +1615,7 @@
     "listing_sold_out": false,
     "price": 63.0,
     "sizes": [
-     "S",
-     "L"
+     "S"
     ],
     "slug": "jaded-london-asymmetric-fencing-jacket",
     "sold_out": false
@@ -1679,6 +1675,6 @@
    }
   }
  },
- "last_size_check": "2026-12-31T11:58:04.175168+00:00",
+ "last_size_check": "2026-12-31T19:44:39.510999+00:00",
  "version": 2
 }
