@@ -2,7 +2,7 @@
  "credits": {
   "period": "2027-01-1",
   "used": {
-   "№1": 1
+   "№1": 25
   },
   "warned": []
  },
@@ -501,6 +501,7 @@
    },
    "first_seen": "2026-10-11",
    "last_seen": "2027-01-01",
+   "missing": true,
    "name": "Jaded London Green Cropped Long Sleeve Graphic Tee",
    "style": "0281382100037",
    "uk": {
@@ -878,7 +879,7 @@
    "color": "004",
    "color_name": "Grey",
    "de": {
-    "checked": "2026-12-30",
+    "checked": "2027-01-01",
     "full_price": 95.0,
     "price": 39.0,
     "slug": "jaded-london-barrel-monster-joggers"
@@ -891,7 +892,9 @@
     "full_price": 75.0,
     "listing_sold_out": false,
     "price": 36.0,
-    "sizes": [],
+    "sizes": [
+     "XL"
+    ],
     "slug": "jaded-london-barrel-monster-joggers",
     "sold_out": false
    }
@@ -925,14 +928,13 @@
    "color": "040",
    "color_name": "Blue",
    "de": {
-    "checked": "2026-12-30",
+    "checked": "2027-01-01",
     "full_price": 109.0,
     "price": 75.0,
     "slug": "jaded-london-stars-stripes-colossus-jeans"
    },
    "first_seen": "2026-10-11",
-   "last_seen": "2026-12-31",
-   "missing": true,
+   "last_seen": "2027-01-01",
    "name": "Jaded London Stars & Stripes Colossus Jeans",
    "style": "0283382100029",
    "uk": {
@@ -1215,7 +1217,7 @@
    "color": "004",
    "color_name": "Grey",
    "de": {
-    "checked": "2026-12-30",
+    "checked": "2027-01-01",
     "full_price": 129.0,
     "price": 75.0,
     "slug": "jaded-london-grey-multi-badge-colossus-jeans"
@@ -1228,7 +1230,10 @@
     "full_price": 100.0,
     "listing_sold_out": false,
     "price": 60.0,
-    "sizes": [],
+    "sizes": [
+     "26",
+     "28"
+    ],
     "slug": "jaded-london-grey-multi-badge-colossus-jeans",
     "sold_out": false
    }
@@ -1674,6 +1679,6 @@
    }
   }
  },
- "last_size_check": "2026-12-31T19:44:39.510999+00:00",
+ "last_size_check": "2027-01-01T12:15:45.222124+00:00",
  "version": 2
 }
