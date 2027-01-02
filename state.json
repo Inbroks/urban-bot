@@ -2,7 +2,7 @@
  "credits": {
   "period": "2027-01-1",
   "used": {
-   "№1": 47
+   "№1": 71
   },
   "warned": []
  },
@@ -175,7 +175,6 @@
     "listing_sold_out": false,
     "price": 21.0,
     "sizes": [
-     "M",
      "L",
      "XL"
     ],
@@ -415,7 +414,7 @@
    "color": "040",
    "color_name": "Blue",
    "de": {
-    "checked": "2026-12-23",
+    "checked": "2027-01-02",
     "full_price": 55.0,
     "price": 20.0,
     "slug": "jaded-london-blue-distressed-baseball-tee"
@@ -429,6 +428,7 @@
     "listing_sold_out": false,
     "price": 15.0,
     "sizes": [
+     "S",
      "L",
      "XL"
     ],
@@ -879,14 +879,13 @@
    "color": "004",
    "color_name": "Grey",
    "de": {
-    "checked": "2027-01-01",
+    "checked": "2027-01-02",
     "full_price": 95.0,
     "price": 39.0,
     "slug": "jaded-london-barrel-monster-joggers"
    },
    "first_seen": "2026-10-11",
-   "last_seen": "2027-01-01",
-   "missing": true,
+   "last_seen": "2027-01-02",
    "name": "Jaded London Barrel Monster Joggers",
    "style": "0283382100027",
    "uk": {
@@ -929,14 +928,13 @@
    "color": "040",
    "color_name": "Blue",
    "de": {
-    "checked": "2027-01-01",
+    "checked": "2027-01-02",
     "full_price": 109.0,
     "price": 75.0,
     "slug": "jaded-london-stars-stripes-colossus-jeans"
    },
    "first_seen": "2026-10-11",
-   "last_seen": "2027-01-01",
-   "missing": true,
+   "last_seen": "2027-01-02",
    "name": "Jaded London Stars & Stripes Colossus Jeans",
    "style": "0283382100029",
    "uk": {
@@ -1219,14 +1217,13 @@
    "color": "004",
    "color_name": "Grey",
    "de": {
-    "checked": "2027-01-01",
+    "checked": "2027-01-02",
     "full_price": 129.0,
     "price": 75.0,
     "slug": "jaded-london-grey-multi-badge-colossus-jeans"
    },
    "first_seen": "2026-10-16",
-   "last_seen": "2027-01-01",
-   "missing": true,
+   "last_seen": "2027-01-02",
    "name": "Jaded London Grey Multi Badge Colossus Jeans",
    "style": "0283382100051",
    "uk": {
@@ -1682,6 +1679,6 @@
    }
   }
  },
- "last_size_check": "2027-01-01T20:16:35.557591+00:00",
+ "last_size_check": "2027-01-02T11:08:54.467836+00:00",
  "version": 2
 }
